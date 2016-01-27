@@ -1,5 +1,3 @@
-# Available tools
-
 * pipe
 * line
 * cable
